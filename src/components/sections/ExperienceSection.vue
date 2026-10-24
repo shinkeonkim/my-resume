@@ -45,6 +45,8 @@ const experiences = useExperiences()
   color: #0a0a0a;
   margin: 0.4rem 0 0.2rem;
   line-height: 1.2;
+  break-after: avoid;
+  page-break-after: avoid;
 }
 
 .company-block:first-child > .company-name {

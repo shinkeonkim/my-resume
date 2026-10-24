@@ -104,6 +104,12 @@ const isProjectCard = (d: DetailItem): boolean => Boolean(d.impact)
   min-width: 0;
 }
 
+.item-header,
+.project-header {
+  break-after: avoid;
+  page-break-after: avoid;
+}
+
 .item-period {
   font-size: 0.72rem;
   color: #7a7a7a;
@@ -242,6 +248,18 @@ const isProjectCard = (d: DetailItem): boolean => Boolean(d.impact)
 }
 
 @media screen and (max-width: 768px) {
+  /* Let a long period wrap below the title instead of squeezing the title */
+  .item-header,
+  .project-header {
+    flex-wrap: wrap;
+    row-gap: 0.1rem;
+  }
+  .item-period,
+  .project-period {
+    white-space: normal;
+    flex-shrink: 1;
+    min-width: 0;
+  }
   .item-title {
     font-size: 0.88rem;
   }

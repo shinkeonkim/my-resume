@@ -34,6 +34,8 @@ defineProps<{
   align-items: baseline;
   gap: 0.5rem;
   flex-wrap: wrap;
+  break-after: avoid;
+  page-break-after: avoid;
 }
 
 .resume-section:first-child .section-title {
