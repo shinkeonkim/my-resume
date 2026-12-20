@@ -11,5 +11,5 @@ export const meta: ExperienceMeta = {
     en: 'Full Stack Developer',
   },
   period: '2026.09 ~ Present',
-  techStack: ['Nest.js', 'React.js', 'TypeScript', 'AWS'],
+  techStack: ['Nest.js', 'TypeORM', 'React.js', 'TypeScript', 'AWS SQS', 'Datadog'],
 }
